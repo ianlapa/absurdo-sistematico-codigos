@@ -1,3 +1,4 @@
 numpy>=1.24
 matplotlib>=3.7
+networkx>=3.0      # só para a versão em rede (episódio 3)
 # para gerar os vídeos (gerar_clipes.py) também é preciso o ffmpeg instalado no sistema

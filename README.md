@@ -10,6 +10,7 @@ Este repositório tem o código das simulações e das animações dos vídeos d
 | --- | --- | --- | --- |
 | 1 | Por que pessoas razoáveis se polarizam? | Confiança limitada (Hegselmann & Krause, 2002) | [`ep01_polarizacao`](ep01_polarizacao/) |
 | 2 | E se tiver gente que nunca muda de ideia? | Confiança limitada com teimosos (Hegselmann & Krause, 2015) | [`ep02_teimosos`](ep02_teimosos/) |
+| 3 (teste) | Teimosos dos dois lados | Confiança limitada com teimosos nos dois extremos, também em rede | [`ep03_teste_visual`](ep03_teste_visual/) |
 
 ## Como rodar
 
@@ -40,13 +41,17 @@ absurdo-sistematico/
 │   ├── modelo.py          # a simulação, curta e comentada
 │   ├── gerar_clipes.py    # as animações do vídeo
 │   └── README.md
-└── ep02_teimosos/
+├── ep02_teimosos/
+│   ├── modelo.py
+│   ├── gerar_clipes.py
+│   └── README.md
+└── ep03_teste_visual/
     ├── modelo.py
     ├── gerar_clipes.py
     └── README.md
 ```
 
-Cada `modelo.py` é independente e só usa `numpy`: dá para ler de cima a baixo e entender a regra inteira.
+Cada `modelo.py` é independente e usa `numpy` (a versão em rede do episódio 3 usa também `networkx`): dá para ler de cima a baixo e entender a regra inteira.
 
 ## Sobre os modelos
 
